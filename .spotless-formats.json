@@ -1,0 +1,12 @@
+[
+  {
+    "includes": ["glob:src/Main.scala"],
+    "steps": [
+      {
+        "$type": "ScalaFmt",
+        "version": "3.9.8",
+        "configFile": ".not-the-default-path.conf"
+      }
+    ]
+  }
+]
